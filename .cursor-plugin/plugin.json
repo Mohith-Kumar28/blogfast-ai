@@ -1,0 +1,23 @@
+{
+  "name": "blogfast",
+  "version": "1.0.0",
+  "description": "Run your SEO blog from your AI: plan, draft, publish and read analytics. Needs a BlogFast account.",
+  "author": {
+    "name": "BlogFast",
+    "email": "support@getblogfast.com",
+    "url": "https://getblogfast.com"
+  },
+  "homepage": "https://getblogfast.com/docs/mcp",
+  "repository": "https://github.com/Mohith-Kumar28/blogfast-ai",
+  "license": "MIT",
+  "keywords": [
+    "blog",
+    "seo",
+    "content",
+    "mcp",
+    "publishing"
+  ],
+  "logo": "assets/logo.png",
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}

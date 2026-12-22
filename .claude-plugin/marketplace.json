@@ -1,0 +1,14 @@
+{
+  "name": "blogfast",
+  "owner": {
+    "name": "BlogFast",
+    "email": "support@getblogfast.com"
+  },
+  "plugins": [
+    {
+      "name": "blogfast",
+      "source": "./",
+      "description": "Run your SEO blog from your AI: plan, draft, publish and read analytics. Needs a BlogFast account."
+    }
+  ]
+}
